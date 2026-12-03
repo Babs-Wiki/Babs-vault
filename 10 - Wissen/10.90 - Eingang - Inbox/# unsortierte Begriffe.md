@@ -68,3 +68,12 @@
 |hosting|
 |konfigurieren vis programieren|
 |vipcoding, nocoding und noch einanders coding|
+|Deploiing ?|
+|Aprotscht |
+|Failover|
+|Container.... i.S. mit für Toll, etwas daraus holen|
+|LiveScam Tool bei ED Behandlung|
+|Bi direktional bei SST|
+|Vostra-Code, was mit Strafartikel|
+|SPI heisst Swiss Pol Index!|
+|SAP HCM-> Avanti -> SAP GUI|
