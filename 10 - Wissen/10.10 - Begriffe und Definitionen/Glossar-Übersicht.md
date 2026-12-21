@@ -1,4 +1,4 @@
-# Glossar-Übersicht
+# 00 Glossar-Übersicht
 
 Zentrales Verzeichnis der bereits abgelegten Glossarbegriffe und der noch unbearbeiteten Inbox.
 
